@@ -1,7 +1,7 @@
 import pandas as pd
 import numpy as np
 
-df = pd.read_csv('ibm_daily.csv', parse_dates=['date']).sort_values('date').reset_index(drop=True)
+df = pd.read_csv('IBM_daily_data.csv', parse_dates=['date']).sort_values('date').reset_index(drop=True)
 
 FAST, SLOW = 5, 20
 df['sma_fast'] = df['close'].rolling(FAST).mean()
